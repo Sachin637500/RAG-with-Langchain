@@ -1,0 +1,5 @@
+NLTK
+pypdf
+langchain
+chromadb
+(pgvector)
