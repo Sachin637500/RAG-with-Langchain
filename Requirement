@@ -3,3 +3,5 @@ pypdf
 langchain
 chromadb
 (pgvector)
+Sentence-transformers
+langchain_text_splitters
