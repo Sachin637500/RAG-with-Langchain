@@ -29,4 +29,8 @@ stor=vect_store()
 stor.Vect(chuck=chunks,embeddings=embeddings,name="Unite-3",location="./chroma_db")
 
 
+query=input("Enter your query to search:")
+user_embedingss=embeddings.embed_query(query)
+
+
 
