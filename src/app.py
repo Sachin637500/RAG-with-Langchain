@@ -20,7 +20,7 @@ print(chunks)
 #Applying embending to chunckings
 
 ebd=ebed()
-embeddings=ebd.hugging_face_embeding()
+embeddings=ebd.hugging_face_embeding(model="sentence-transformers/all-MiniLM-L6-v2")
 
 #Storing vectors after embedding
 #location=./chroma_db
@@ -28,9 +28,6 @@ embeddings=ebd.hugging_face_embeding()
 stor=vect_store()
 stor.Vect(chuck=chunks,embeddings=embeddings,name="Unite-3",location="./chroma_db")
 
-
-query=input("Enter your query to search:")
-user_embedingss=embeddings.embed_query(query)
 
 
 
