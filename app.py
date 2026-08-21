@@ -5,4 +5,5 @@ app=Flask(__name__)
 @app.route('/',methods=['GET','POST'])
 
 def Home():
-    return ''''<h1>Home page</h1>'''
+    return '''enter the question<input type="text" name"query"><br><br>
+<input type="submit" name="Submit">'''
