@@ -11,14 +11,17 @@ vector_store = Chroma(
     persist_directory="./chroma_db"
 )
 
-query = input("Enter your query: ")
 
-result = vector_store.similarity_search(
-    query=query,
-    k=3
-)
+def retrieve(query):
 
-for i, document in enumerate(result):
-    print(f"\n--- Result {i+1} ---")
-    print("Document:", document.page_content)
-    print("Metadata:", document.metadata)
+    results = vector_store.similarity_search(
+        query=query,
+        k=3
+    )
+
+    context = "\n\n".join(
+        document.page_content
+        for document in results
+    )
+
+    return context
