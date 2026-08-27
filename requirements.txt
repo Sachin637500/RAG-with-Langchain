@@ -1,0 +1,10 @@
+langchain-chroma
+NLTK
+pypdf
+langchain
+chromadb
+Sentence-transformers
+langchain_text_splitters
+fastapi
+uvicorn
+
