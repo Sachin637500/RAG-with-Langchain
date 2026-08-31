@@ -1,5 +1,5 @@
 from langchain_chroma import Chroma
-from Embedding import ebed
+from src.Embedding import ebed
 
 embeddings = ebed.hugging_face_embeding(
     "sentence-transformers/all-MiniLM-L6-v2"
