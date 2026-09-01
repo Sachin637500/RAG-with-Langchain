@@ -8,7 +8,7 @@ print("step-1")
 #loader class function call
 
 ld=loaders()
-text=ld.load('D:/RAG-Langchain/document/unit-3.pdf')
+text=ld.load('PDF path')   #set your pdf path which you want to ask question the run one time
 print("step-2")
 
 #chunking it take by default 500, 100
@@ -26,7 +26,10 @@ embeddings=ebd.hugging_face_embeding(model="sentence-transformers/all-MiniLM-L6-
 #location=./chroma_db
 #name=unite-3
 stor=vect_store()
-stor.Vect(chuck=chunks,embeddings=embeddings,name="Unite-3",location="./chroma_db")
+stor.Vect(chuck=chunks,embeddings=embeddings,name="Lname",location="L-store of vector data")
+
+#Lname you can puth any name but in retriever.py  line no 9 same name also puth there
+#L-store of vector data any location but make sure same location in retrival also in line No11
 
 
 
