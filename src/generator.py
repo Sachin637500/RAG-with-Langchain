@@ -2,7 +2,7 @@ from langchain_ollama import ChatOllama
 
 
 llm = ChatOllama(
-    model="gemma3:1b",
+    model="gemma3:1b", #i am now running this project on local LLM but you can put your API key by reffering .env file
     temperature=0
 )
 
