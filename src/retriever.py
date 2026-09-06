@@ -6,9 +6,9 @@ embeddings = ebed.hugging_face_embeding(
 )
 
 vector_store = Chroma(
-    collection_name="Unite-3",
+    collection_name="Lname",
     embedding_function=embeddings,
-    persist_directory="./chroma_db"
+    persist_directory="L-store of vector data"
 )
 
 
